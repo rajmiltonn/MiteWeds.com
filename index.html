@@ -789,9 +789,15 @@
       letter-spacing: .02em;
       line-height: 1;
       white-space: nowrap;
+      transition: background .22s ease, border-color .22s ease, color .22s ease, transform .22s ease;
     }
     .location-actions .text-button:first-child { border-color: var(--champagne); background: var(--champagne); color: var(--forest); }
-    .location-actions .text-button:first-child:hover, .location-actions .text-button:first-child:focus-visible { background: var(--ivory); color: var(--forest); }
+    .location-actions .text-button:hover, .location-actions .text-button:focus-visible {
+      transform: translateY(-2px);
+      border-color: #e3dabc;
+      background: #e3dabc;
+      color: var(--forest);
+    }
     .location-actions svg { width: 13px; height: 13px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
 
     /* Closing */
