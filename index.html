@@ -619,6 +619,15 @@
       border: 1px solid rgba(184,137,47,.35);
       background: rgba(255,253,245,.63);
       text-align: center;
+      transition: transform .28s ease, border-color .28s ease, background-color .28s ease, box-shadow .28s ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      .family-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(184,137,47,.72);
+        background: #e3dabc;
+        box-shadow: 0 14px 30px rgba(49,53,38,.12);
+      }
     }
     .family-card::before { position: absolute; inset: 7px; border: 1px solid rgba(184,137,47,.16); content: ""; pointer-events: none; }
     .family-card .cross-mark { width: 38px; height: 38px; margin-bottom: 14px; font-size: 21px; }
@@ -817,9 +826,18 @@
       border: 2px solid rgba(181,157,91,.8);
       background: rgba(214,190,138,.08);
       box-shadow: 0 12px 35px rgba(0,0,0,.22);
+      transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
     }
     .closing-photo::after { position: absolute; inset: 5px; border: 1px solid rgba(214,190,138,.38); content: ""; pointer-events: none; }
     .closing-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+    @media (hover: hover) and (pointer: fine) {
+      .closing-photo:hover {
+        transform: translateY(-6px);
+        border-color: #e3dabc;
+        box-shadow: 0 0 0 3px rgba(227,218,188,.18), 0 0 28px rgba(227,218,188,.48), 0 16px 38px rgba(0,0,0,.3);
+      }
+      .closing-photo:hover::after { border-color: rgba(227,218,188,.78); }
+    }
     .closing-signoff { margin: 0; color: rgba(255,253,245,.65); font: italic 18px var(--serif); }
     .closing-names { margin: 3px 0 13px; color: var(--champagne); font: 400 30px/1.1 var(--serif); }
     .mobile-name-break { display: none; }
